@@ -406,7 +406,7 @@
 
           <article class="projeto">
             <div class="projeto__cabecalho">
-              <h3 class="projeto__titulo">Plataforma inteligente para anomalias industriais</h3>
+              <h3 class="projeto__titulo">Sistema inteligente de predição de anomalias industriais</h3>
               <p class="projeto__status">Em andamento · 2025 – atual</p>
             </div>
             <p class="projeto__descricao">
@@ -427,6 +427,12 @@
               <li>Modelos por API</li>
               <li>Rastreamento de experimentos</li>
               <li>Manutenção baseada em dados</li>
+              <li>FastAPI</li>
+              <li>LightGBM</li>
+              <li>scikit-learn</li>
+              <li>Prophet</li>
+              <li>MLflow</li>
+              <li>Docker</li>
             </ul>
           </article>
 
@@ -442,7 +448,7 @@
               gestão e os indicadores de OEE da linha.
             </p>
             <p class="projeto__descricao">
-              A tela Modelos permite alternar o método de segmentação: OpenCV clássico (Otsu, textura,
+              Métodos de segmentação implementados: OpenCV clássico (Otsu, textura,
               HSV, K-Means, filtros de ruído, gate geométrico e ajuste ao retângulo), watershed com
               sementes por brilho e separação por bordas, rede neural (UNet servida por TensorRT) e
               segmentação YOLO. O motor de inferência pode ser iniciado e interrompido pela interface,
@@ -456,35 +462,6 @@
               <li>UNet</li>
               <li>TensorRT</li>
               <li>Segmentação YOLO</li>
-            </ul>
-          </article>
-
-          <article class="projeto">
-            <div class="projeto__cabecalho">
-              <h3 class="projeto__titulo">S3i: Sistema Inteligente de Intervenções Industriais</h3>
-              <p class="projeto__status">Em andamento</p>
-            </div>
-            <p class="projeto__descricao">
-              Plataforma SaaS de manutenção industrial voltada a micro, pequenas e médias empresas,
-              com manutenção preditiva e prescritiva. A plataforma classifica anomalias nos ativos,
-              faz a classificação ABC do parque de equipamentos, utiliza análise de dados e machine
-              learning para orientar intervenções e conta com IA generativa para elaborar laudos de
-              inspeção.
-            </p>
-            <p class="projeto__descricao">
-              Projeto contemplado pelo edital FINEP/B+P Smart Factory (2025), com meta de evolução de
-              TRL 6 para TRL 8. O backend usa FastAPI com Pydantic, SQLAlchemy e Alembic; os modelos
-              combinam LightGBM, scikit-learn e Prophet, otimizados com Optuna; o rastreamento e o
-              registro de modelos usam MLflow com PostgreSQL e armazenamento compatível com S3
-              (RustFS), com empacotamento em Docker e Docker Compose.
-            </p>
-            <ul class="projeto__marcadores" aria-label="Palavras-chave do projeto">
-              <li>FastAPI</li>
-              <li>LightGBM</li>
-              <li>scikit-learn</li>
-              <li>Prophet</li>
-              <li>MLflow</li>
-              <li>Docker</li>
             </ul>
           </article>
         </div>
