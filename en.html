@@ -102,7 +102,7 @@
               </svg>
               LinkedIn
             </a>
-            <a class="btn btn--contorno" href="https://busca-cv-lattes.cnpq.br/curriculo/5648801750297189"
+            <a class="btn btn--contorno" href="https://lattes.cnpq.br/5648801750297189"
               target="_blank" rel="noopener noreferrer">
               Lattes CV
               <svg class="icone icone--sm" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
@@ -433,6 +433,65 @@
               <li>Data-driven maintenance</li>
             </ul>
           </article>
+
+          <article class="projeto">
+            <div class="projeto__cabecalho">
+              <h3 class="projeto__titulo">Computer vision system for MDF area measurement</h3>
+              <p class="projeto__status">In progress · model retraining phase</p>
+            </div>
+            <p class="projeto__descricao">
+              Computer vision system that measures the area of MDF boards on painting lines, in
+              square meters. The application receives the image of each board and the pulse of a
+              belt rotation sensor, detects the boards, computes the area and feeds the management
+              database and the line's OEE indicators.
+            </p>
+            <p class="projeto__descricao">
+              The Models screen allows swapping the segmentation method: classic OpenCV (Otsu,
+              texture, HSV, K-Means, noise filters, a geometry gate and snap-to-rectangle),
+              watershed with brightness seeds and edge-based separation, a neural network (UNet
+              served by TensorRT) and YOLO segmentation. The inference engine can be started and
+              stopped from the interface, which shows the model and method in use. My role in the
+              project was directly in the development of the computer vision model, including the
+              retraining phase.
+            </p>
+            <ul class="projeto__marcadores" aria-label="Project keywords">
+              <li>Computer vision</li>
+              <li>OpenCV</li>
+              <li>Watershed</li>
+              <li>UNet</li>
+              <li>TensorRT</li>
+              <li>YOLO segmentation</li>
+            </ul>
+          </article>
+
+          <article class="projeto">
+            <div class="projeto__cabecalho">
+              <h3 class="projeto__titulo">S3i: Intelligent System for Industrial Interventions</h3>
+              <p class="projeto__status">In progress</p>
+            </div>
+            <p class="projeto__descricao">
+              SaaS platform for industrial maintenance aimed at micro, small and medium
+              enterprises, with predictive and prescriptive maintenance. The platform classifies
+              anomalies in assets, runs the ABC classification of the equipment park, uses data
+              analysis and machine learning to guide interventions and features generative AI to
+              draft inspection reports.
+            </p>
+            <p class="projeto__descricao">
+              Project selected by the FINEP/B+P Smart Factory call (2025), targeting an evolution
+              from TRL 6 to TRL 8. The backend uses FastAPI with Pydantic, SQLAlchemy and
+              Alembic; the models combine LightGBM, scikit-learn and Prophet, optimized with
+              Optuna; model tracking and registry use MLflow with PostgreSQL and S3-compatible
+              storage (RustFS), packaged with Docker and Docker Compose.
+            </p>
+            <ul class="projeto__marcadores" aria-label="Project keywords">
+              <li>FastAPI</li>
+              <li>LightGBM</li>
+              <li>scikit-learn</li>
+              <li>Prophet</li>
+              <li>MLflow</li>
+              <li>Docker</li>
+            </ul>
+          </article>
         </div>
       </div>
     </section>
@@ -565,7 +624,7 @@
             </a>
           </li>
           <li>
-            <a class="contato" href="https://busca-cv-lattes.cnpq.br/curriculo/5648801750297189" target="_blank"
+            <a class="contato" href="https://lattes.cnpq.br/5648801750297189" target="_blank"
               rel="noopener noreferrer">
               <svg class="icone" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
                 <path
@@ -614,7 +673,7 @@
       <nav class="rodape__nav" aria-label="Footer links">
         <a href="https://www.linkedin.com/in/brunoelvis/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
         <a href="https://github.com/Bruno-Elvis" target="_blank" rel="noopener noreferrer">GitHub</a>
-        <a href="https://busca-cv-lattes.cnpq.br/curriculo/5648801750297189" target="_blank"
+        <a href="https://lattes.cnpq.br/5648801750297189" target="_blank"
           rel="noopener noreferrer">Lattes</a>
         <a href="#topo">Back to top</a>
       </nav>

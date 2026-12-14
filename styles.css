@@ -822,7 +822,6 @@ a.lang-switch__item:hover {
   text-transform: uppercase;
   letter-spacing: 0.06em;
   color: var(--cor-destaque);
-  white-space: nowrap;
 }
 
 .projeto__descricao {
