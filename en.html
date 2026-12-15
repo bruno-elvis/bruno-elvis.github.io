@@ -469,6 +469,40 @@
               <li>YOLO segmentation</li>
             </ul>
           </article>
+
+          <article class="projeto">
+            <div class="projeto__cabecalho">
+              <h3 class="projeto__titulo">Postura Segura · Postural Compliance Index</h3>
+              <p class="projeto__status">In progress · POC / Phase 1</p>
+            </div>
+            <p class="projeto__descricao">
+              System that scores postural and ergonomic compliance using computer vision,
+              developed by Instituto SENAI de Tecnologia (IST) for SESI/SENAI (FINDES). Each
+              camera is linked to an area of the plant, the system captures video, detects people
+              and estimates pose, computes adapted ergonomic scores (REBA, RULA and ROSA, based on
+              the official tables) and the ICP, the Postural Compliance Index from 0 to 100.
+              Results are aggregated from person to camera and area in a KPI dashboard with
+              trends, heatmap, events and recommendations.
+            </p>
+            <p class="projeto__descricao">
+              The system is designed with privacy from the ground up, in compliance with the LGPD
+              (Brazilian data protection law): it does not record video, pixelates faces in
+              snapshots, performs no nominal identification and applies k-anonymity in
+              aggregations. The scores are indicative, for triage, and do not replace the AEP and
+              AET assessments required by NR-17. The Phase 1 POC includes an implemented and
+              tested backend and frontend, with assisted ROSA, recommendations, trends and a demo
+              route; the project roadmap includes authentication and admin features, real webcam
+              testing and validation by an ergonomist.
+            </p>
+            <ul class="projeto__marcadores" aria-label="Project keywords">
+              <li>Computer vision</li>
+              <li>Pose estimation</li>
+              <li>OpenVINO</li>
+              <li>FastAPI</li>
+              <li>Ergonomics (REBA, RULA, ROSA)</li>
+              <li>Privacy and LGPD</li>
+            </ul>
+          </article>
         </div>
       </div>
     </section>

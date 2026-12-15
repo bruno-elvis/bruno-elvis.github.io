@@ -464,6 +464,39 @@
               <li>Segmentação YOLO</li>
             </ul>
           </article>
+
+          <article class="projeto">
+            <div class="projeto__cabecalho">
+              <h3 class="projeto__titulo">Postura Segura · Índice de Conformidade Postural</h3>
+              <p class="projeto__status">Em andamento · POC / Fase 1</p>
+            </div>
+            <p class="projeto__descricao">
+              Sistema de pontuação de conformidade postural e ergonômica por visão computacional,
+              desenvolvido pelo Instituto SENAI de Tecnologia (IST) para o SESI/SENAI (FINDES). Cada
+              câmera é vinculada a uma área da planta, o sistema captura vídeo, detecta pessoas e
+              estima a pose, calcula escores ergonômicos adaptados (REBA, RULA e ROSA, com base nas
+              tabelas oficiais) e o ICP, o Índice de Conformidade Postural de 0 a 100. Os resultados
+              são agregados de pessoa para câmera e área em um painel de KPIs com tendências,
+              heatmap, eventos e recomendações.
+            </p>
+            <p class="projeto__descricao">
+              O sistema foi projetado com privacidade desde a origem, em conformidade com a LGPD:
+              não grava vídeo, pixela o rosto nos snapshots, não realiza identificação nominal e
+              aplica k-anonimato nas agregações. Os escores são indicativos, para triagem, e não
+              substituem a AEP e a AET da NR-17. A POC da Fase 1 inclui backend e frontend
+              implementados e testados, com ROSA assistido, recomendações, tendências e rota de
+              demonstração; a sequência do projeto contempla autenticação e administração, testes
+              com webcam real e validação por ergonomista.
+            </p>
+            <ul class="projeto__marcadores" aria-label="Palavras-chave do projeto">
+              <li>Visão computacional</li>
+              <li>Estimativa de pose</li>
+              <li>OpenVINO</li>
+              <li>FastAPI</li>
+              <li>Ergonomia (REBA, RULA, ROSA)</li>
+              <li>Privacidade e LGPD</li>
+            </ul>
+          </article>
         </div>
       </div>
     </section>
